@@ -1,5 +1,3 @@
-# Getting Started with Context Free Art
-
 ## What is Context Free Art
 
 Context Free Art is a powerful and exciting tool for creating a wide range of beautiful and interesting images. But it is also an immediate gateway into a world of expressive creation: it runs on many operating systems, it's free, and very little programming experience is strictly necessary to begin creating images.
