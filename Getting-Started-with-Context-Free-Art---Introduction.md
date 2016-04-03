@@ -1,6 +1,6 @@
 ## What is Context Free Art
 
-Context Free Art is a powerful and exciting tool for creating a wide range of beautiful and interesting images. But it is also an immediate gateway into a world of expressive creation: it runs on many operating systems, it's free, and very little programming experience is strictly necessary to begin creating images.
+[Context Free Art](http://www.contextfreeart.org/) is a powerful and exciting tool for creating a wide range of beautiful and interesting images. But it is also an immediate gateway into a world of expressive creation: it runs on many operating systems, it's free, and very little programming experience is strictly necessary to begin creating images.
 
 ## What is this guide
 
@@ -19,3 +19,5 @@ Of course, writing context-free rules is a form of programming, and hopefully th
 This is a new guide, which should be expanded upon soon. But beyond that, it is yet another ethereal piece of documentation revolving around a living and changing software system. Therefore, this guide may one day be **finished**, but it will never be **completed**, as long as Context Free Art is under active development.
 
 I wish this guide to become as dynamic as the software it documents, following and updating as the system changes, in order to lift up newcomers and allow them to participate in the creation of their own context-free art, with as little frustration as possible, using the fullest vocabulary of expression afforded by the robust and extensive software.
+
+[[Getting started with Context Free Art]]
