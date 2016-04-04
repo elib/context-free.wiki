@@ -23,3 +23,11 @@ shape HELLO {
 	TRIANGLE[x +2]
 }
 ```
+After pressing the Render button, the code should generate something like this:
+![hello world!](https://github.com/elib/context-free/raw/feature/wikiResources/wiki-resources/1-hello.png)
+
+Let's take a closer look at what we have.
+
+### Rules
+### Shapes
+### Shape adjustments
