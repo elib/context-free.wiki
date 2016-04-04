@@ -28,6 +28,18 @@ After pressing the Render button, the code should generate something like this:
 
 Let's take a closer look at what we have.
 
-### Rules
+### A note about rule-based programming
+
+Context-Free is all about *rules*. We define rules that tell the program how to go about the drawing process. A rule can be either be *immediately drawable* (a shape or a fill), or it can call *other rules*. Any rule can be invoked at any time by any other rule - and this is why we call such languages *context-free*.
+
+Writing for context-free languages is essentially writing a list of rules.
+
+### Startshape
+
+The very first line of our code is a special directive called `startshape`. This tells the interpreter which rule to start with, out of the list of rules we wrote.
+
 ### Shapes
+
+As mentioned above, only immediately drawable rules are actually drawn to the screen. These rules are `SQUARE`, `CIRCLE`, `TRIANGLE`, and `FILL`. (See also: [[Primitive Shapes]].)
+
 ### Shape adjustments
