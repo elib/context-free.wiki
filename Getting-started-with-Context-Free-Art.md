@@ -26,7 +26,9 @@ shape HELLO {
 After pressing the Render button, the code should generate something like this:
 ![hello world!](https://github.com/elib/context-free/raw/feature/wikiResources/wiki-resources/1-hello.png)
 
-Let's take a closer look at what we have.
+A square, a circle, and a triangle appear on screen. These happen to be the shapes we defined in the code above, so let's see how they are drawn.
+
+`SQUARE[x -2]` is a rule that tells Context Free to draw a unit square, two units left of the center (the origin). `TRIANGLE[x +2]` tells Context Free to draw a unit triangle, two units to the right of the center. And `CIRCLE[]` is a unit circle, drawn at the origin. These three directives are _rules_, or more specifically, _primitive shape_ rules. But not only that - our `shape HELLO { ... }` is also a rule.
 
 ### A note about rule-based programming
 
